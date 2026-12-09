@@ -42,7 +42,7 @@ body { overflow-x: hidden; }
   display: flex;
   align-items: center;
   color: #fff;
-  background: #24163e url('../images/victoria-falls-hero.png') center/cover no-repeat;
+  background: #24163e url('../images/victoria-falls-hero.jpg') center/cover no-repeat;
 }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(26,15,54,.94) 0%, rgba(44,25,67,.77) 42%, rgba(35,18,50,.22) 75%, rgba(20,12,35,.12) 100%), linear-gradient(0deg, rgba(19,12,34,.67), transparent 50%); }
 .hero-inner { position: relative; z-index: 1; padding-top: 8.5rem; padding-bottom: 5rem; display: flex; align-items: flex-end; justify-content: space-between; gap: 3rem; }
@@ -136,7 +136,7 @@ body { overflow-x: hidden; }
 .gallery-item figcaption { position: absolute; z-index: 1; left: 1.25rem; right: 1.25rem; bottom: 1.1rem; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 
 .story-section { display: grid; grid-template-columns: 1.15fr .85fr; min-height: 620px; background: var(--color-primary-dark); }
-.story-image { background: url('../images/victoria-falls-hero.png') 72% center/cover no-repeat; }
+.story-image { background: url('../images/victoria-falls-hero.jpg') 72% center/cover no-repeat; }
 .story-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(3rem,7vw,7rem); color: #fff; }
 .story-copy h2 { font-family: var(--font-display); font-size: clamp(2.7rem,5vw,4.8rem); line-height: 1.04; letter-spacing: -.04em; margin: .5rem 0 1.4rem; }
 .story-copy > p { color: rgba(255,255,255,.72); font-size: 1.06rem; }
@@ -144,7 +144,7 @@ body { overflow-x: hidden; }
 .story-details small, .story-details strong { display: block; }
 .story-details small { text-transform: uppercase; font-size: .66rem; letter-spacing: .1em; color: rgba(255,255,255,.55); }
 .story-details strong { font-family: var(--font-display); font-size: 1.5rem; }
-.venue-community-image { background-image: linear-gradient(rgba(34,20,51,.08),rgba(34,20,51,.2)), url('../images/community-gathering.jpeg'); background-position: center; }
+.venue-community-image { background-image: linear-gradient(rgba(34,20,51,.08),rgba(34,20,51,.2)), url('../images/community-gathering-1024.jpeg'); background-position: center; }
 .venue-site-link { align-self: flex-start; margin-top: 2rem; padding-bottom: .25rem; border-bottom: 1px solid rgba(255,255,255,.4); font-size: .84rem; font-weight: 700; color: #fff; }
 .venue-section { background: #fff; }
 .venue-experiences { padding-top: 6.5rem; padding-bottom: 6.5rem; }
@@ -186,7 +186,7 @@ body { overflow-x: hidden; }
 .footer { padding-top: 4.5rem; }
 
 /* Agenda page */
-.agenda-hero { background: linear-gradient(120deg,rgba(29,20,56,.96),rgba(78,48,87,.84)), url('../images/victoria-falls-hero.png') center/cover; color: #fff; padding: 11rem 0 5rem; }
+.agenda-hero { background: linear-gradient(120deg,rgba(29,20,56,.96),rgba(78,48,87,.84)), url('../images/victoria-falls-hero.jpg') center/cover; color: #fff; padding: 11rem 0 5rem; }
 .agenda-hero h1 { font: 500 clamp(3.5rem,8vw,7rem)/.95 var(--font-display); letter-spacing: -.05em; max-width: 850px; }
 .agenda-hero p { max-width: 620px; color: rgba(255,255,255,.75); font-size: 1.1rem; margin-top: 1.5rem; }
 .agenda-jump { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 2rem; }
@@ -207,8 +207,8 @@ body { overflow-x: hidden; }
 .agenda-day-tint { background: #efe9f1; }
 .agenda-photo-break { position: relative; min-height: 620px; display: flex; align-items: center; color: #fff; background-size: cover; background-position: center; overflow: hidden; }
 .agenda-photo-break::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg,rgba(24,14,43,.9),rgba(24,14,43,.25)); }
-.agenda-photo-research { background-image: url('../images/research-poster-community.jpeg'); background-position: center 34%; }
-.agenda-photo-keynote { background-image: url('../images/leadership-stage.jpeg'); background-position: center 42%; }
+.agenda-photo-research { background-image: url('../images/research-poster-community-1024.jpeg'); background-position: center 34%; }
+.agenda-photo-keynote { background-image: url('../images/leadership-stage-1024.jpeg'); background-position: center 42%; }
 .agenda-photo-keynote::before { background: linear-gradient(270deg,rgba(24,14,43,.92),rgba(24,14,43,.16)); }
 .agenda-photo-break .container { position: relative; z-index: 1; }
 .agenda-photo-copy { max-width: 580px; padding: 5rem 0; }
@@ -286,7 +286,7 @@ body { overflow-x: hidden; }
   .brand-mark { width: 40px; height: 40px; border-radius: 10px; font-size: .85rem; }
   .brand-title { font-size: .82rem; }
   .brand-sub { font-size: .67rem; }
-  .hero { min-height: auto; }
+  .hero { min-height: auto; background-image: url('../images/victoria-falls-hero-960.jpg'); }
   .hero-inner { padding-top: 9rem; padding-bottom: 4rem; }
   .hero h1 { font-size: clamp(3.4rem,18vw,5.2rem); }
   .event-facts { flex-direction: column; gap: 1rem; }
@@ -307,6 +307,10 @@ body { overflow-x: hidden; }
   .experience-grid { grid-template-columns: 1fr; }
   .experience-card { min-height: 235px; }
   .agenda-photo-break { min-height: 560px; }
+  .venue-community-image { background-image: linear-gradient(rgba(34,20,51,.08),rgba(34,20,51,.2)), url('../images/community-gathering-640.jpeg'); }
+  .agenda-hero { background-image: linear-gradient(120deg,rgba(29,20,56,.96),rgba(78,48,87,.84)), url('../images/victoria-falls-hero-960.jpg'); }
+  .agenda-photo-research { background-image: url('../images/research-poster-community-640.jpeg'); }
+  .agenda-photo-keynote { background-image: url('../images/leadership-stage-640.jpeg'); }
   .interest-form { grid-template-columns: 1fr; padding: 1.25rem; }
   .interest-form label, .interest-form button, .interest-form .form-feedback { grid-column: 1; }
   .schedule-item { grid-template-columns: 1fr; gap: .5rem; }

@@ -1,130 +1,627 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WHC 2027 | Women's Health Reimagined</title>
-  <meta name="description" content="Join the Women's Health Conference in Lusaka, Zambia, January 27–29, 2027." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="css/home.css" />
-</head>
-<body>
-  <div class="announcement-bar"><div class="container announcement-inner"><span><strong>WHC 2027</strong> &bull; January 27–29, 2027 &bull; Lusaka, Zambia</span><a class="announcement-link" href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/" target="_blank" rel="noopener noreferrer">Call for Abstracts Now Open &rarr;</a></div></div>
-
-  <header class="navbar navbar-overlay" id="navbar">
-    <div class="container nav-container">
-      <a class="brand" href="index.html" aria-label="WHC 2027 home"><span class="brand-mark">WHC</span><span class="brand-text"><strong class="brand-title">Women's Health Conference</strong><span class="brand-sub">Zambia &bull; January 2027</span></span></a>
-      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
-        <a class="nav-link" href="#about">About</a><a class="nav-link" href="agenda.html">Agenda</a><a class="nav-link" href="#speakers">Speakers</a><a class="nav-link" href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/" target="_blank" rel="noopener noreferrer">Abstracts</a><a class="nav-link" href="#venue">Venue</a>
-        <div class="nav-actions-mobile"><a class="btn btn-primary btn-full" href="#register">Register interest</a></div>
-      </nav>
-      <div class="nav-actions"><a class="btn btn-primary btn-sm" href="#register">Delegate registration</a></div>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WHC 2027 | Women's Health Reimagined</title>
+    <meta
+      name="description"
+      content="Join the Women's Health Conference in Lusaka, Zambia, January 27–29, 2027."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="images/victoria-falls-hero-960.jpg" media="(max-width: 640px)" fetchpriority="high" />
+    <link rel="preload" as="image" href="images/victoria-falls-hero.jpg" media="(min-width: 641px)" fetchpriority="high" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home.css" />
+  </head>
+  <body>
+    <div class="announcement-bar">
+      <div class="container announcement-inner">
+        <span
+          ><strong>WHC 2027</strong> &bull; January 27–29, 2027 &bull; Lusaka,
+          Zambia</span
+        ><a
+          class="announcement-link"
+          href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Call for Abstracts Now Open &rarr;</a
+        >
+      </div>
     </div>
-  </header>
 
-  <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-overlay"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <span class="hero-kicker">Women's Health Conference &bull; WHC 2027</span>
-          <h1 id="hero-title">Women's health,<br /><em>reimagined.</em></h1>
-          <p class="hero-theme">Equity, leadership and innovation for healthier women and stronger communities.</p>
-          <div class="event-facts" aria-label="Conference details">
-            <div class="event-fact"><span class="fact-icon" aria-hidden="true">&#128197;</span><span><small>Conference dates</small><strong>27–29 January 2027</strong></span></div>
-            <div class="event-fact"><span class="fact-icon" aria-hidden="true">&#9678;</span><span><small>Destination</small><strong>Lusaka, Zambia</strong></span></div>
+    <header class="navbar navbar-overlay" id="navbar">
+      <div class="container nav-container">
+        <a class="brand" href="index.html" aria-label="WHC 2027 home"
+          ><span class="brand-mark">WHC</span
+          ><span class="brand-text"
+            ><strong class="brand-title">Women's Health Conference</strong
+            ><span class="brand-sub">Zambia &bull; January 2027</span></span
+          ></a
+        >
+        <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+          <a class="nav-link" href="#about">About</a
+          ><a class="nav-link" href="agenda.html">Agenda</a
+          ><a class="nav-link" href="#speakers">Speakers</a
+          ><a
+            class="nav-link"
+            href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Abstracts</a
+          ><a class="nav-link" href="#venue">Venue</a>
+          <div class="nav-actions-mobile">
+            <a class="btn btn-primary btn-full" href="#register"
+              >Register interest</a
+            >
           </div>
-          <div class="hero-actions"><a class="btn btn-rose btn-lg" href="#register">Register interest</a><a class="btn btn-ghost-light btn-lg" href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/" target="_blank" rel="noopener noreferrer">Submit an abstract</a><a class="text-link-light" href="agenda.html">Explore the programme &rarr;</a></div>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-primary btn-sm" href="#register"
+            >Delegate registration</a
+          >
         </div>
-        <div class="countdown-card" aria-label="Countdown to opening day"><span>Opening in</span><div class="countdown-row"><div><strong id="cd-days">--</strong><small>Days</small></div><div><strong id="cd-hours">--</strong><small>Hours</small></div><div><strong id="cd-mins">--</strong><small>Mins</small></div><div><strong id="cd-secs">--</strong><small>Secs</small></div></div></div>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <a class="hero-credit" href="#venue">Victoria Falls, Zambia &darr;</a>
-    </section>
+    </header>
 
-    <section class="welcome-strip" id="about">
-      <div class="container welcome-grid">
-        <div><span class="section-tag">Welcome to WHC 2027</span><h2 class="section-title">A meeting place for ideas that move women's health forward.</h2></div>
-        <div class="welcome-copy"><p>Clinicians, researchers, policymakers, innovators and emerging leaders will gather in Zambia to exchange practical solutions, build lasting partnerships and shape a more equitable future of care.</p><div class="welcome-stats"><span><strong>3</strong> days</span><span><strong>5</strong> programme pillars</span><span><strong>1</strong> shared purpose</span></div></div>
-      </div>
-    </section>
-
-    <section class="section agenda-preview" id="programme">
-      <div class="container">
-        <div class="section-heading-row"><div class="section-header"><span class="section-tag">At a glance</span><h2 class="section-title">Three days. One bold conversation.</h2><p class="section-lead">A high-level view of the conference journey. Visit the agenda page for sessions, times and programme details.</p></div><a class="arrow-link" href="agenda.html">View full agenda <span>&rarr;</span></a></div>
-        <div class="day-grid">
-          <article class="day-card day-card-featured"><span class="day-number">01</span><span class="day-date">Wednesday &bull; 27 January</span><h3>Health Equity</h3><p>Opening plenary, maternal health, access to care and the realities shaping women's outcomes.</p><a href="agenda.html#day-1">Explore day one &rarr;</a></article>
-          <article class="day-card"><span class="day-number">02</span><span class="day-date">Thursday &bull; 28 January</span><h3>Leadership and Growth in Women's Health</h3><p>Workforce pathways, mentorship, policy leadership and practical workshops for change-makers.</p><a href="agenda.html#day-2">Explore day two &rarr;</a></article>
-          <article class="day-card"><span class="day-number">03</span><span class="day-date">Friday &bull; 29 January</span><h3>Innovation &amp; Gala</h3><p>Digital health, clinical innovation, poster highlights and an evening celebrating impact.</p><a href="agenda.html#day-3">Explore day three &rarr;</a></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="editorial-split" data-reveal="left">
-      <div class="editorial-image"><img src="images/research-dialogue.jpeg" alt="Researchers discussing a women's health poster presentation" /></div>
-      <div class="editorial-copy"><span class="section-tag">Ideas in action</span><h2>Research becomes richer when we share it.</h2><p>WHC is designed for the conversations around the programme too—new collaborators at a poster, a question after a panel and the introduction that becomes a lasting partnership.</p><a class="arrow-link" href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/" target="_blank" rel="noopener noreferrer">Share your work <span>&rarr;</span></a></div>
-    </section>
-
-    <section class="section speakers-section" id="speakers">
-      <div class="container">
-        <div class="section-heading-row"><div class="section-header"><span class="section-tag">Meet the voices</span><h2 class="section-title">Featured speakers</h2><p class="section-lead">Leaders bringing regional insight, clinical experience and fresh thinking to the WHC stage.</p></div><div class="carousel-controls" aria-label="Speaker carousel controls"><button type="button" id="speakerPrev" aria-label="Previous speakers">&larr;</button><button type="button" id="speakerNext" aria-label="Next speakers">&rarr;</button></div></div>
-        <div class="speaker-track" id="speakerTrack" tabindex="0">
-          <article class="speaker-card"><div class="speaker-photo" data-portrait="images/speakers/roma-chilengi.jpg"><span>RC</span></div><div class="speaker-info"><span>Health equity</span><h3>Prof. Roma Chilengi</h3><p>Opening remarks &amp; public health leadership</p></div></article>
-          <article class="speaker-card"><div class="speaker-photo" data-portrait="images/speakers/friday-okonofua.jpg"><span>FO</span></div><div class="speaker-info"><span>Women's health</span><h3>Dr. Friday Okonofua</h3><p>Regional health burden &amp; solutions</p></div></article>
-          <article class="speaker-card"><div class="speaker-photo" data-portrait="images/speakers/gloria-hutchinson-colas.jpg"><span>GH</span></div><div class="speaker-info"><span>Innovation</span><h3>Dr. Gloria Hutchinson-Colas</h3><p>Equity, menopause &amp; AI innovation</p></div></article>
-          <article class="speaker-card"><div class="speaker-photo" data-portrait="images/speakers/monica-pansari.jpg"><span>MP</span></div><div class="speaker-info"><span>Oncology</span><h3>Dr. Monica Pansari</h3><p>Global leadership in women's cancer care</p></div></article>
-          <article class="speaker-card"><div class="speaker-photo" data-portrait="images/speakers/damali-campbell-oparaji.jpg"><span>DC</span></div><div class="speaker-info"><span>Maternal health</span><h3>Dr. Damali Campbell-Oparaji</h3><p>Equitable care delivery innovation</p></div></article>
-          <article class="speaker-card"><div class="speaker-photo" data-portrait="images/speakers/antonia-olidapo.jpg"><span>AO</span></div><div class="speaker-info"><span>Digital health</span><h3>Antonia Olidapo, MD</h3><p>Scalable mobile and clinical technology</p></div></article>
-        </div>
-        <p class="portrait-note">Speaker photography will be added as confirmations are finalised.</p>
-      </div>
-    </section>
-
-    <section class="conference-gallery" aria-labelledby="gallery-title">
-      <div class="container gallery-heading" data-reveal="up"><span class="section-tag">The WHC experience</span><h2 class="section-title" id="gallery-title">Learning feels different when everyone belongs.</h2></div>
-      <div class="gallery-grid">
-        <figure class="gallery-item gallery-item-tall" data-reveal="left"><img src="images/women-health-keynote.jpeg" alt="A women's health advocate speaking at a conference" /><figcaption>Voices that move the room</figcaption></figure>
-        <figure class="gallery-item" data-reveal="up"><img src="images/conference-session.jpeg" alt="Delegates listening to a scientific conference presentation" /><figcaption>Ideas grounded in evidence</figcaption></figure>
-        <figure class="gallery-item" data-reveal="up"><img src="images/women-leaders.jpeg" alt="Women health leaders gathered together" /><figcaption>Leadership across generations</figcaption></figure>
-        <figure class="gallery-item gallery-item-wide" data-reveal="right"><img src="images/conference-networking.jpeg" alt="Women connecting during a professional conference" /><figcaption>Connections that continue</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="venue-section" id="venue">
-      <div class="story-section" data-reveal="right">
-        <div class="story-image venue-community-image" role="img" aria-label="Women gathering at a health advocacy event"></div>
-        <div class="story-copy"><span class="section-tag">Conference venue</span><h2>Meet at Ciêla Resort &amp; Spa.</h2><p>A resort setting at Bonanza Estate gives delegates room to focus, connect and unwind. Ciêla combines accommodation, conference facilities, dining, wellness and an 18-hole golf course within one Lusaka destination.</p><div class="story-details"><span><small>From the airport</small><strong>About 10 km</strong></span><span><small>Setting</small><strong>Bonanza Estate</strong></span></div><a class="venue-site-link" href="https://cielaresort.com/" target="_blank" rel="noopener">Visit the resort website &nearr;</a></div>
-      </div>
-
-      <div class="container venue-experiences">
-        <div class="section-heading-row"><div class="section-header"><span class="section-tag">Beyond the sessions</span><h2 class="section-title">A little space to breathe and connect.</h2><p class="section-lead">Sample delegate activities that can complement the scientific programme. Final availability will be confirmed closer to the conference.</p></div></div>
-        <div class="experience-grid">
-          <article class="experience-card" data-reveal="up"><span>01</span><h3>Morning trail reset</h3><p>A relaxed walk along Ciêla's 4 km adventure trail before the first session.</p></article>
-          <article class="experience-card" data-reveal="up"><span>02</span><h3>Spa &amp; wellness hour</h3><p>Quiet treatments, hydrotherapy or a small-group wellbeing session after a full conference day.</p></article>
-          <article class="experience-card" data-reveal="up"><span>03</span><h3>Golf-side sundowner</h3><p>Informal networking overlooking the Bonanza fairways, with optional golf for interested delegates.</p></article>
-          <article class="experience-card" data-reveal="up"><span>04</span><h3>Boma connection dinner</h3><p>A warm Zambian dining experience under the stars with fireside conversation.</p></article>
-        </div>
-
-        <details class="venue-more">
-          <summary><span>View more places &amp; delegate experiences</span><span class="summary-icon">+</span></summary>
-          <div class="place-grid">
-            <article><span>Culture</span><h3>Lusaka National Museum</h3><p>An optional cultural visit exploring Zambia's history, art and heritage.</p></article>
-            <article><span>Nature</span><h3>Chaminuka Game Reserve</h3><p>A bookable post-conference wildlife and art experience outside the city.</p></article>
-            <article><span>Local life</span><h3>Soweto Market</h3><p>A guided visit to one of Lusaka's most vibrant markets for fabrics, food and everyday city life.</p></article>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="hero-kicker"
+              >Women's Health Conference &bull; WHC 2027</span
+            >
+            <h1 id="hero-title">Women's health,<br /><em>reimagined.</em></h1>
+            <p class="hero-theme">
+              Equity, leadership and innovation for healthier women and stronger
+              communities.
+            </p>
+            <div class="event-facts" aria-label="Conference details">
+              <div class="event-fact">
+                <span class="fact-icon" aria-hidden="true">&#128197;</span
+                ><span
+                  ><small>Conference dates</small
+                  ><strong>27–29 January 2027</strong></span
+                >
+              </div>
+              <div class="event-fact">
+                <span class="fact-icon" aria-hidden="true">&#9678;</span
+                ><span
+                  ><small>Destination</small
+                  ><strong>Lusaka, Zambia</strong></span
+                >
+              </div>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-rose btn-lg" href="#register"
+                >Register interest</a
+              ><a
+                class="btn btn-ghost-light btn-lg"
+                href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Submit an abstract</a
+              ><a class="text-link-light" href="agenda.html"
+                >Explore the programme &rarr;</a
+              >
+            </div>
           </div>
-        </details>
+          <div class="countdown-card" aria-label="Countdown to opening day">
+            <span>Opening in</span>
+            <div class="countdown-row">
+              <div><strong id="cd-days">--</strong><small>Days</small></div>
+              <div><strong id="cd-hours">--</strong><small>Hours</small></div>
+              <div><strong id="cd-mins">--</strong><small>Mins</small></div>
+              <div><strong id="cd-secs">--</strong><small>Secs</small></div>
+            </div>
+          </div>
+        </div>
+        <a class="hero-credit" href="#venue">Victoria Falls, Zambia &darr;</a>
+      </section>
+
+      <section class="welcome-strip" id="about">
+        <div class="container welcome-grid">
+          <div>
+            <span class="section-tag">Welcome to WHC 2027</span>
+            <h2 class="section-title">
+              A meeting place for ideas that move women's health forward.
+            </h2>
+          </div>
+          <div class="welcome-copy">
+            <p>
+              Clinicians, researchers, policymakers, innovators and emerging
+              leaders will gather in Zambia to exchange practical solutions,
+              build lasting partnerships and shape a more equitable future of
+              care.
+            </p>
+            <div class="welcome-stats">
+              <span><strong>3</strong> days</span
+              ><span><strong>5</strong> programme pillars</span
+              ><span><strong>1</strong> shared purpose</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section agenda-preview" id="programme">
+        <div class="container">
+          <div class="section-heading-row">
+            <div class="section-header">
+              <span class="section-tag">At a glance</span>
+              <h2 class="section-title">Three days. One bold conversation.</h2>
+              <p class="section-lead">
+                A high-level view of the conference journey. Visit the agenda
+                page for sessions, times and programme details.
+              </p>
+            </div>
+            <a class="arrow-link" href="agenda.html"
+              >View full agenda <span>&rarr;</span></a
+            >
+          </div>
+          <div class="day-grid">
+            <article class="day-card day-card-featured">
+              <span class="day-number">01</span
+              ><span class="day-date">Wednesday &bull; 27 January</span>
+              <h3>Health Equity</h3>
+              <p>
+                Opening plenary, maternal health, access to care and the
+                realities shaping women's outcomes.
+              </p>
+              <a href="agenda.html#day-1">Explore day one &rarr;</a>
+            </article>
+            <article class="day-card">
+              <span class="day-number">02</span
+              ><span class="day-date">Thursday &bull; 28 January</span>
+              <h3>Leadership and Growth in Women's Health</h3>
+              <p>
+                Workforce pathways, mentorship, policy leadership and practical
+                workshops for change-makers.
+              </p>
+              <a href="agenda.html#day-2">Explore day two &rarr;</a>
+            </article>
+            <article class="day-card">
+              <span class="day-number">03</span
+              ><span class="day-date">Friday &bull; 29 January</span>
+              <h3>Innovation &amp; Gala</h3>
+              <p>
+                Digital health, clinical innovation, poster highlights and an
+                evening celebrating impact.
+              </p>
+              <a href="agenda.html#day-3">Explore day three &rarr;</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="editorial-split" data-reveal="left">
+        <div class="editorial-image">
+          <img
+            src="images/research-dialogue.jpeg"
+            srcset="images/research-dialogue-640.jpeg 640w, images/research-dialogue.jpeg 1284w"
+            sizes="(max-width: 900px) 100vw, 55vw"
+            width="1284"
+            height="962"
+            loading="lazy"
+            decoding="async"
+            alt="Researchers discussing a women's health poster presentation"
+          />
+        </div>
+        <div class="editorial-copy">
+          <span class="section-tag">Ideas in action</span>
+          <h2>Research becomes richer when we share it.</h2>
+          <p>
+            WHC is designed for the conversations around the programme too—new
+            collaborators at a poster, a question after a panel and the
+            introduction that becomes a lasting partnership.
+          </p>
+          <a
+            class="arrow-link"
+            href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Share your work <span>&rarr;</span></a
+          >
+        </div>
+      </section>
+
+      <section class="section speakers-section" id="speakers">
+        <div class="container">
+          <div class="section-heading-row">
+            <div class="section-header">
+              <span class="section-tag">Meet the voices</span>
+              <h2 class="section-title">Featured speakers</h2>
+              <p class="section-lead">
+                Leaders bringing regional insight, clinical experience and fresh
+                thinking to the WHC stage.
+              </p>
+            </div>
+            <div
+              class="carousel-controls"
+              aria-label="Speaker carousel controls"
+            >
+              <button
+                type="button"
+                id="speakerPrev"
+                aria-label="Previous speakers"
+              >
+                &larr;</button
+              ><button
+                type="button"
+                id="speakerNext"
+                aria-label="Next speakers"
+              >
+                &rarr;
+              </button>
+            </div>
+          </div>
+          <div class="speaker-track" id="speakerTrack" tabindex="0">
+            <article class="speaker-card">
+              <div
+                class="speaker-photo"
+                data-portrait="images/speakers/roma-chilengi.jpg"
+              >
+                <span>RC</span>
+              </div>
+              <div class="speaker-info">
+                <span>Health equity</span>
+                <h3>Prof. Roma Chilengi</h3>
+                <p>Opening remarks &amp; public health leadership</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <div
+                class="speaker-photo"
+                data-portrait="images/speakers/friday-okonofua.jpg"
+              >
+                <span>FO</span>
+              </div>
+              <div class="speaker-info">
+                <span>Women's health</span>
+                <h3>Dr. Friday Okonofua</h3>
+                <p>Regional health burden &amp; solutions</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <div
+                class="speaker-photo"
+                data-portrait="images/speakers/gloria-hutchinson-colas.jpg"
+              >
+                <span>GH</span>
+              </div>
+              <div class="speaker-info">
+                <span>Innovation</span>
+                <h3>Dr. Gloria Hutchinson-Colas</h3>
+                <p>Equity, menopause &amp; AI innovation</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <div
+                class="speaker-photo"
+                data-portrait="images/speakers/monica-pansari.jpg"
+              >
+                <span>MP</span>
+              </div>
+              <div class="speaker-info">
+                <span>Oncology</span>
+                <h3>Dr. Monica Pansari</h3>
+                <p>Global leadership in women's cancer care</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <div
+                class="speaker-photo"
+                data-portrait="images/speakers/damali-campbell-oparaji.jpg"
+              >
+                <span>DC</span>
+              </div>
+              <div class="speaker-info">
+                <span>Maternal health</span>
+                <h3>Dr. Damali Campbell-Oparaji</h3>
+                <p>Equitable care delivery innovation</p>
+              </div>
+            </article>
+            <article class="speaker-card">
+              <div
+                class="speaker-photo"
+                data-portrait="images/speakers/antonia-olidapo.jpg"
+              >
+                <span>AO</span>
+              </div>
+              <div class="speaker-info">
+                <span>Digital health</span>
+                <h3>Antonia Olidapo, MD</h3>
+                <p>Scalable mobile and clinical technology</p>
+              </div>
+            </article>
+          </div>
+          <!-- <p class="portrait-note">Speaker photography will be added as confirmations are finalised.</p> -->
+        </div>
+      </section>
+
+      <section class="conference-gallery" aria-labelledby="gallery-title">
+        <div class="container gallery-heading" data-reveal="up">
+          <span class="section-tag">The WHC experience</span>
+          <h2 class="section-title" id="gallery-title">
+            Learning feels different when everyone belongs.
+          </h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item-tall" data-reveal="left">
+            <img
+              src="images/women-health-keynote.jpeg"
+              srcset="images/women-health-keynote-640.jpeg 640w, images/women-health-keynote.jpeg 1284w"
+              sizes="(max-width: 900px) 100vw, 36vw"
+              width="1284"
+              height="1702"
+              loading="lazy"
+              decoding="async"
+              alt="A women's health advocate speaking at a conference"
+            />
+            <figcaption>Voices that move the room</figcaption>
+          </figure>
+          <figure class="gallery-item" data-reveal="up">
+            <img
+              src="images/conference-session.jpeg"
+              srcset="images/conference-session-640.jpeg 640w, images/conference-session.jpeg 1284w"
+              sizes="(max-width: 640px) 100vw, 32vw"
+              width="1284"
+              height="951"
+              loading="lazy"
+              decoding="async"
+              alt="Delegates listening to a scientific conference presentation"
+            />
+            <figcaption>Ideas grounded in evidence</figcaption>
+          </figure>
+          <figure class="gallery-item" data-reveal="up">
+            <img
+              src="images/women-leaders.jpeg"
+              srcset="images/women-leaders-640.jpeg 640w, images/women-leaders.jpeg 1284w"
+              sizes="(max-width: 640px) 100vw, 32vw"
+              width="1284"
+              height="846"
+              loading="lazy"
+              decoding="async"
+              alt="Women health leaders gathered together"
+            />
+            <figcaption>Leadership across generations</figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item-wide" data-reveal="right">
+            <img
+              src="images/conference-networking.jpeg"
+              srcset="images/conference-networking-640.jpeg 640w, images/conference-networking.jpeg 1284w"
+              sizes="(max-width: 900px) 100vw, 64vw"
+              width="1284"
+              height="957"
+              loading="lazy"
+              decoding="async"
+              alt="Women connecting during a professional conference"
+            />
+            <figcaption>Connections that continue</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="venue-section" id="venue">
+        <div class="story-section" data-reveal="right">
+          <div
+            class="story-image venue-community-image"
+            role="img"
+            aria-label="Women gathering at a health advocacy event"
+          ></div>
+          <div class="story-copy">
+            <span class="section-tag">Conference venue</span>
+            <h2>Meet at Ciêla Resort &amp; Spa.</h2>
+            <p>
+              A resort setting at Bonanza Estate gives delegates room to focus,
+              connect and unwind. Ciêla combines accommodation, conference
+              facilities, dining, wellness and an 18-hole golf course within one
+              Lusaka destination.
+            </p>
+            <div class="story-details">
+              <span
+                ><small>From the airport</small
+                ><strong>About 10 km</strong></span
+              ><span
+                ><small>Setting</small><strong>Bonanza Estate</strong></span
+              >
+            </div>
+            <a
+              class="venue-site-link"
+              href="https://cielaresort.com/"
+              target="_blank"
+              rel="noopener"
+              >Visit the resort website &nearr;</a
+            >
+          </div>
+        </div>
+
+        <div class="container venue-experiences">
+          <div class="section-heading-row">
+            <div class="section-header">
+              <span class="section-tag">Beyond the sessions</span>
+              <h2 class="section-title">
+                A little space to breathe and connect.
+              </h2>
+              <p class="section-lead">
+                Sample delegate activities that can complement the scientific
+                programme. Final availability will be confirmed closer to the
+                conference.
+              </p>
+            </div>
+          </div>
+          <div class="experience-grid">
+            <article class="experience-card" data-reveal="up">
+              <span>01</span>
+              <h3>Morning trail reset</h3>
+              <p>
+                A relaxed walk along Ciêla's 4 km adventure trail before the
+                first session.
+              </p>
+            </article>
+            <article class="experience-card" data-reveal="up">
+              <span>02</span>
+              <h3>Spa &amp; wellness hour</h3>
+              <p>
+                Quiet treatments, hydrotherapy or a small-group wellbeing
+                session after a full conference day.
+              </p>
+            </article>
+            <article class="experience-card" data-reveal="up">
+              <span>03</span>
+              <h3>Golf-side sundowner</h3>
+              <p>
+                Informal networking overlooking the Bonanza fairways, with
+                optional golf for interested delegates.
+              </p>
+            </article>
+            <article class="experience-card" data-reveal="up">
+              <span>04</span>
+              <h3>Boma connection dinner</h3>
+              <p>
+                A warm Zambian dining experience under the stars with fireside
+                conversation.
+              </p>
+            </article>
+          </div>
+
+          <details class="venue-more">
+            <summary>
+              <span>View more places &amp; delegate experiences</span
+              ><span class="summary-icon">+</span>
+            </summary>
+            <div class="place-grid">
+              <article>
+                <span>Culture</span>
+                <h3>Lusaka National Museum</h3>
+                <p>
+                  An optional cultural visit exploring Zambia's history, art and
+                  heritage.
+                </p>
+              </article>
+              <article>
+                <span>Nature</span>
+                <h3>Chaminuka Game Reserve</h3>
+                <p>
+                  A bookable post-conference wildlife and art experience outside
+                  the city.
+                </p>
+              </article>
+              <article>
+                <span>Local life</span>
+                <h3>Soweto Market</h3>
+                <p>
+                  A guided visit to one of Lusaka's most vibrant markets for
+                  fabrics, food and everyday city life.
+                </p>
+              </article>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="section opportunity-section" id="abstracts">
+        <div class="container opportunity-grid">
+          <div>
+            <span class="section-tag tag-light">Share your work</span>
+            <h2>Bring your research to WHC 2027.</h2>
+            <p>
+              We welcome abstracts and posters addressing health equity,
+              clinical excellence, leadership, innovation and community-centred
+              care.
+            </p>
+          </div>
+          <a
+            class="btn btn-light btn-lg"
+            href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Submit an abstract</a
+          >
+        </div>
+      </section>
+
+      <section class="section registration-section" id="register">
+        <div class="container registration-grid">
+          <div>
+            <span class="section-tag">Stay connected</span>
+            <h2 class="section-title">
+              Be first to hear when registration opens.
+            </h2>
+            <p class="section-lead">
+              Join the priority list for delegate updates, speaker announcements
+              and travel information.
+            </p>
+          </div>
+          <form class="interest-form" id="interestForm">
+            <label
+              ><span>Name</span
+              ><input
+                id="regName"
+                type="text"
+                name="name"
+                placeholder="Your full name"
+                required /></label
+            ><label
+              ><span>Email</span
+              ><input
+                type="email"
+                name="email"
+                placeholder="you@example.com"
+                required /></label
+            ><button class="btn btn-rose btn-lg" type="submit">
+              Join the priority list
+            </button>
+            <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <span class="brand-mark">WHC</span>
+          <p>
+            <strong>Women's Health Conference 2027</strong><br />27–29 January
+            &bull; Lusaka, Zambia
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#about">About</a><a href="agenda.html">Agenda</a
+          ><a href="#speakers">Speakers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Take part</h4>
+          <a
+            href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Abstracts</a
+          ><a href="#register">Registration</a
+          ><a href="mailto:info@whc2027.org">Contact us</a>
+        </div>
       </div>
-    </section>
-
-    <section class="section opportunity-section" id="abstracts"><div class="container opportunity-grid"><div><span class="section-tag tag-light">Share your work</span><h2>Bring your research to WHC 2027.</h2><p>We welcome abstracts and posters addressing health equity, clinical excellence, leadership, innovation and community-centred care.</p></div><a class="btn btn-light btn-lg" href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/" target="_blank" rel="noopener noreferrer">Submit an abstract</a></div></section>
-
-    <section class="section registration-section" id="register"><div class="container registration-grid"><div><span class="section-tag">Stay connected</span><h2 class="section-title">Be first to hear when registration opens.</h2><p class="section-lead">Join the priority list for delegate updates, speaker announcements and travel information.</p></div><form class="interest-form" id="interestForm"><label><span>Name</span><input id="regName" type="text" name="name" placeholder="Your full name" required /></label><label><span>Email</span><input type="email" name="email" placeholder="you@example.com" required /></label><button class="btn btn-rose btn-lg" type="submit">Join the priority list</button><p class="form-feedback" id="formFeedback" aria-live="polite"></p></form></div></section>
-  </main>
-
-  <footer class="footer"><div class="container footer-grid"><div class="footer-brand"><span class="brand-mark">WHC</span><p><strong>Women's Health Conference 2027</strong><br />27–29 January &bull; Lusaka, Zambia</p></div><div class="footer-col"><h4>Explore</h4><a href="#about">About</a><a href="agenda.html">Agenda</a><a href="#speakers">Speakers</a></div><div class="footer-col"><h4>Take part</h4><a href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/" target="_blank" rel="noopener noreferrer">Abstracts</a><a href="#register">Registration</a><a href="mailto:info@whc2027.org">Contact us</a></div></div><div class="container footer-bottom"><span>&copy; 2027 Women's Health Conference</span><span>Women's health. Shared purpose. Lasting change.</span></div></footer>
-  <script src="js/script.js"></script>
-</body>
+      <div class="container footer-bottom">
+        <span>&copy; 2027 Women's Health Conference</span
+        ><span>Women's health. Shared purpose. Lasting change.</span>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
 </html>
