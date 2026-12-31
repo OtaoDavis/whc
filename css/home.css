@@ -255,7 +255,14 @@ body { overflow-x: hidden; }
 .story-details small, .story-details strong { display: block; }
 .story-details small { text-transform: uppercase; font-size: .66rem; letter-spacing: .1em; color: rgba(255,255,255,.55); }
 .story-details strong { font-family: var(--font-display); font-size: 1.5rem; }
-.venue-community-image { background-image: linear-gradient(rgba(34,20,51,.08),rgba(34,20,51,.2)), url('../images/community-gathering-1024.jpeg'); background-position: center; }
+.venue-conference-photo { position: relative; min-width: 0; min-height: 500px; overflow: hidden; }
+.venue-conference-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 48% center; }
+.venue-conference-photo figcaption { position: absolute; right: 1.5rem; bottom: 1.5rem; left: 1.5rem; width: fit-content; padding: .6rem .85rem; border-radius: 6px; background: rgba(24,20,18,.72); color: #fff; font-size: .72rem; }
+.story-copy .venue-introduction { margin-top: 1.25rem; font-size: .95rem; }
+.venue-introduction strong { color: #fff; }
+.venue-links { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; }
+.venue-section .story-details { flex-wrap: wrap; gap: 1.25rem 2rem; }
+.venue-section .story-details strong { font-size: 1.25rem; }
 .venue-site-link { align-self: flex-start; margin-top: 2rem; padding-bottom: .25rem; border-bottom: 1px solid rgba(255,255,255,.4); font-size: .84rem; font-weight: 700; color: #fff; }
 .venue-section { background: #fff; }
 .venue-experiences { padding-top: 6.5rem; padding-bottom: 6.5rem; }
@@ -418,7 +425,7 @@ body { overflow-x: hidden; }
   .experience-grid { grid-template-columns: 1fr; }
   .experience-card { min-height: 235px; }
   .agenda-photo-break { min-height: 560px; }
-  .venue-community-image { background-image: linear-gradient(rgba(34,20,51,.08),rgba(34,20,51,.2)), url('../images/community-gathering-640.jpeg'); }
+  .venue-conference-photo { min-height: 320px; }
   .agenda-hero { background-image: linear-gradient(120deg,rgba(29,20,56,.96),rgba(78,48,87,.84)), url('../images/victoria-falls-hero-960.jpg'); }
   .agenda-photo-research { background-image: url('../images/research-poster-community-640.jpeg'); }
   .agenda-photo-keynote { background-image: url('../images/leadership-stage-640.jpeg'); }
