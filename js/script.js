@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   if (countdownParts.days) {
-    const openingTime = new Date('2027-01-18T09:00:00+02:00').getTime();
+    const openingTime = new Date('2027-08-18T09:00:00+02:00').getTime();
 
     const updateCountdown = () => {
       const remaining = Math.max(0, openingTime - Date.now());

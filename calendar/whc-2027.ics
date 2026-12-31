@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:whc-2027-conference@whc.cavendishza.org
+SEQUENCE:1
 DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270121
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
 SUMMARY:Women's Health Conference (WHC) 2027
 LOCATION:Lusaka\, Zambia
-DESCRIPTION:Main conference: January 18-20\, 2027.\n
+DESCRIPTION:Main conference: August 18-20\, 2027.\n
  Equity\, leadership and innovation in women's health.\n
- Pre-conference workshops and orientation: January 17\, 2027.\n
+ Pre-conference workshops and orientation: August 17\, 2027.\n
  Check the conference programme for session times and venue details.
 STATUS:CONFIRMED
 TRANSP:OPAQUE
