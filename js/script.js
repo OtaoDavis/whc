@@ -1,4 +1,67 @@
 document.addEventListener('DOMContentLoaded', () => {
+  const purposeVideo = document.getElementById('purpose-video');
+  if (purposeVideo) {
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const connection = navigator.connection;
+    const conserveData = connection && (connection.saveData || /(^|-)2g$/.test(connection.effectiveType));
+    let inView = false;
+    let finished = false;
+
+    const syncPurposeVideo = async () => {
+      if (!inView || document.hidden || finished || motionPreference.matches || conserveData) {
+        purposeVideo.pause();
+        return;
+      }
+      if (!purposeVideo.getAttribute('src')) {
+        purposeVideo.src = purposeVideo.dataset.videoSrc;
+      }
+      purposeVideo.muted = true;
+      try {
+        await purposeVideo.play();
+        if (!inView || document.hidden || finished || motionPreference.matches) purposeVideo.pause();
+      } catch {
+        // Keep the poster visible when autoplay is unavailable.
+      }
+    };
+
+    purposeVideo.addEventListener('error', () => {
+      finished = true;
+      purposeVideo.removeAttribute('src');
+      purposeVideo.load();
+    }, { once: true });
+    motionPreference.addEventListener('change', () => { void syncPurposeVideo(); });
+    document.addEventListener('visibilitychange', () => { void syncPurposeVideo(); });
+
+    const observePurposeVideo = () => {
+      if ('IntersectionObserver' in window) {
+        const videoObserver = new IntersectionObserver((entries) => {
+          inView = entries[0].isIntersecting;
+          void syncPurposeVideo();
+        }, { threshold: 0.15 });
+        videoObserver.observe(purposeVideo);
+      }
+    };
+    if (document.readyState === 'complete') observePurposeVideo();
+    else window.addEventListener('load', observePurposeVideo, { once: true });
+  }
+
+  const calendarPicker = document.getElementById('calendar-picker');
+  if (calendarPicker && typeof calendarPicker.showModal === 'function') {
+    document.querySelectorAll('[data-calendar-open]').forEach((trigger) => {
+      trigger.addEventListener('click', (event) => {
+        event.preventDefault();
+        calendarPicker.showModal();
+      });
+    });
+    calendarPicker.addEventListener('click', (event) => {
+      const bounds = calendarPicker.getBoundingClientRect();
+      if (event.target === calendarPicker &&
+          (event.clientX < bounds.left || event.clientX > bounds.right ||
+           event.clientY < bounds.top || event.clientY > bounds.bottom)) {
+        calendarPicker.close();
+      }
+    });
+  }
   const revealItems = document.querySelectorAll('[data-reveal]');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -54,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
 
   if (countdownParts.days) {
-    const openingTime = new Date('2027-01-27T09:00:00+02:00').getTime();
+    const openingTime = new Date('2027-01-18T09:00:00+02:00').getTime();
 
     const updateCountdown = () => {
       const remaining = Math.max(0, openingTime - Date.now());

@@ -6,7 +6,7 @@
     <title>WHC 2027 | Women's Health Reimagined</title>
     <meta
       name="description"
-      content="Join the Women's Health Conference in Lusaka, Zambia, January 27–29, 2027."
+      content="Join the Women's Health Conference in Lusaka, Zambia, January 18–20, 2027."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,8 +14,20 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="preload" as="image" href="images/victoria-falls-hero-960.jpg" media="(max-width: 640px)" fetchpriority="high" />
-    <link rel="preload" as="image" href="images/victoria-falls-hero.jpg" media="(min-width: 641px)" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      href="images/victoria-falls-hero-960.jpg"
+      media="(max-width: 640px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="images/victoria-falls-hero.jpg"
+      media="(min-width: 641px)"
+      fetchpriority="high"
+    />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/home.css" />
   </head>
@@ -23,14 +35,14 @@
     <div class="announcement-bar">
       <div class="container announcement-inner">
         <span
-          ><strong>WHC 2027</strong> &bull; January 27–29, 2027 &bull; Lusaka,
+          ><strong>WHC 2027</strong> &bull; January 18–20, 2027 &bull; Lusaka,
           Zambia</span
         ><a
           class="announcement-link"
           href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/"
           target="_blank"
           rel="noopener noreferrer"
-          >Call for Abstracts Now Open &rarr;</a
+          >Submit an abstract &rarr;</a
         >
       </div>
     </div>
@@ -46,7 +58,7 @@
         >
         <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
           <a class="nav-link" href="#about">About</a
-          ><a class="nav-link" href="agenda.html">Agenda</a
+          ><a class="nav-link" href="agenda.html">Programme</a
           ><a class="nav-link" href="#speakers">Speakers</a
           ><a
             class="nav-link"
@@ -86,17 +98,34 @@
             <span class="hero-kicker"
               >Women's Health Conference &bull; WHC 2027</span
             >
-            <h1 id="hero-title">Women's health,<br /><em>reimagined.</em></h1>
+            <h1 id="hero-title">Women's Health,<br /><em>Reimagined.</em></h1>
             <p class="hero-theme">
               Equity, leadership and innovation for healthier women and stronger
               communities.
             </p>
             <div class="event-facts" aria-label="Conference details">
-              <div class="event-fact">
-                <span class="fact-icon" aria-hidden="true">&#128197;</span
-                ><span
-                  ><small>Conference dates</small
-                  ><strong>27–29 January 2027</strong></span
+              <div class="conference-date-group">
+                <a
+                  class="event-fact conference-date-link"
+                  href="#calendar-picker"
+                  data-calendar-open
+                  aria-haspopup="dialog"
+                  aria-controls="calendar-picker"
+                  aria-label="Choose a calendar for the conference, January 18–20, 2027"
+                >
+                  <span class="fact-icon" aria-hidden="true">&#128197;</span>
+                  <span
+                    ><small>Conference dates</small
+                    ><strong>18–20 January 2027</strong></span
+                  >
+                </a>
+                <a
+                  class="calendar-save"
+                  href="#calendar-picker"
+                  data-calendar-open
+                  aria-haspopup="dialog"
+                  aria-controls="calendar-picker"
+                  >Save to calendar <span aria-hidden="true">+</span></a
                 >
               </div>
               <div class="event-fact">
@@ -107,22 +136,28 @@
                 >
               </div>
             </div>
+            <a class="preconference-notice" href="agenda.html#pre-conference"
+              ><strong>Pre-conference &bull; Sunday, 17 January 2027</strong
+              ><span
+                >Workshops &amp; orientation before the main conference. View
+                programme &rarr;</span
+              ></a
+            >
             <div class="hero-actions">
-              <a class="btn btn-rose btn-lg" href="#register"
-                >Register interest</a
-              ><a
-                class="btn btn-ghost-light btn-lg"
+              <a
+                class="btn btn-rose btn-lg"
                 href="https://whc.cavendishza.org/auth/?next=/whc-2027-call-for-abstracts-final/"
                 target="_blank"
                 rel="noopener noreferrer"
                 >Submit an abstract</a
-              ><a class="text-link-light" href="agenda.html"
-                >Explore the programme &rarr;</a
               >
             </div>
           </div>
-          <div class="countdown-card" aria-label="Countdown to opening day">
-            <span>Opening in</span>
+          <div
+            class="countdown-card"
+            aria-label="Countdown to the main conference on January 18, 2027"
+          >
+            <span>Starts in</span>
             <div class="countdown-row">
               <div><strong id="cd-days">--</strong><small>Days</small></div>
               <div><strong id="cd-hours">--</strong><small>Hours</small></div>
@@ -134,26 +169,202 @@
         <a class="hero-credit" href="#venue">Victoria Falls, Zambia &darr;</a>
       </section>
 
-      <section class="welcome-strip" id="about">
-        <div class="container welcome-grid">
-          <div>
-            <span class="section-tag">Welcome to WHC 2027</span>
-            <h2 class="section-title">
-              A meeting place for ideas that move women's health forward.
+      <section
+        class="purpose-section"
+        id="about"
+        aria-labelledby="purpose-title"
+      >
+        <div class="purpose-film">
+          <video
+            class="purpose-video"
+            id="purpose-video"
+            muted
+            loop
+            playsinline
+            preload="none"
+            poster="images/community-gathering-1024.jpeg"
+            aria-hidden="true"
+            tabindex="-1"
+            data-video-src="videos/women-collaborating.mp4"
+          ></video>
+          <div class="purpose-shade" aria-hidden="true"></div>
+          <div class="container purpose-film-content">
+            <h2 class="section-tag" id="purpose-title">
+              Why we are coming together
             </h2>
-          </div>
-          <div class="welcome-copy">
-            <p>
-              Clinicians, researchers, policymakers, innovators and emerging
-              leaders will gather in Zambia to exchange practical solutions,
-              build lasting partnerships and shape a more equitable future of
-              care.
+            <blockquote>
+              <p>
+                “Women’s health equity is not a privilege we should aspire to
+                provide.
+                <em>It is a fundamental right we must commit to protecting.</em
+                >”
+              </p>
+            </blockquote>
+            <p class="purpose-film-caption">
+              Every woman. Every community. A shared commitment to better care.
             </p>
-            <div class="welcome-stats">
-              <span><strong>3</strong> days</span
-              ><span><strong>5</strong> programme pillars</span
-              ><span><strong>1</strong> shared purpose</span>
+          </div>
+          <!-- <a class="purpose-credit" href="https://mixkit.co/free-stock-video/three-women-meeting-916/" target="_blank" rel="noopener noreferrer">Stock footage: Mixkit &nearr;</a> -->
+        </div>
+
+        <div class="container purpose-story">
+          <div class="purpose-story-heading" data-reveal="left">
+            <span class="section-tag">A shared vision. Collective action.</span>
+            <h3>Better care <em>begins with us.</em></h3>
+          </div>
+          <div class="purpose-story-copy" data-reveal="right">
+            <p>
+              Across communities and around the world, disparities in women’s
+              health continue to affect access to quality care and health
+              outcomes. Addressing these inequities requires a shared vision,
+              collective expertise, and a commitment to meaningful change.
+            </p>
+            <p>
+              That is why our four organisations have joined forces to present
+              this conference. Together, we aim to elevate the conversation,
+              share knowledge, strengthen partnerships, and inspire solutions
+              that advance equitable healthcare for all women.
+            </p>
+            <p class="purpose-commitment">
+              Our message is simple: Women’s health equity cannot wait, and
+              meaningful progress requires collective action.
+            </p>
+          </div>
+          <div
+            class="purpose-partners"
+            aria-label="Organisations presenting the conference"
+          >
+            <p class="purpose-partners-label">
+              Coming together for women’s health
+            </p>
+            <ul>
+              <li>
+                <a
+                  class="partner-logo partner-logo-cavendish"
+                  href="https://www.cavendishza.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><img
+                    src="images/partners/cavendish-university-zambia.png"
+                    alt="Cavendish University Zambia"
+                    width="200"
+                    height="73"
+                    loading="lazy"
+                    decoding="async"
+                /></a>
+              </li>
+              <li>
+                <a
+                  class="partner-logo"
+                  href="https://rwjms.rutgers.edu/institute/womens-health"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><img
+                    src="images/partners/rutgers-health.svg"
+                    alt="Rutgers Health — Women’s Health Institute"
+                    width="1000"
+                    height="200"
+                    loading="lazy"
+                    decoding="async"
+                /></a>
+              </li>
+              <li>
+                <a
+                  class="partner-logo"
+                  href="https://www.wharconline.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><img
+                    src="images/partners/wharc.png"
+                    alt="Women’s Health and Action Research Centre, Nigeria"
+                    width="229"
+                    height="60"
+                    loading="lazy"
+                    decoding="async"
+                /></a>
+              </li>
+              <li>
+                <a
+                  class="partner-logo partner-logo-njbwpa"
+                  href="https://www.njbwpa.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><img
+                    src="images/partners/njbwpa.png"
+                    alt="New Jersey Black Women Physicians Association"
+                    width="500"
+                    height="128"
+                    loading="lazy"
+                    decoding="async"
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="purpose-impact" aria-labelledby="impact-title">
+        <div class="container purpose-impact-grid">
+          <figure class="purpose-impact-photo" data-reveal="left">
+            <img
+              src="images/equity-community.jpeg"
+              alt="Women gathered at an event focused on equity and their communities"
+              width="768"
+              height="1017"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>
+              Knowledge shared. Capacity strengthened. Communities at the
+              centre.
+            </figcaption>
+          </figure>
+          <div class="purpose-impact-copy" data-reveal="right">
+            <span class="section-tag">Why this matters in Zambia</span>
+            <h2 id="impact-title">
+              Behind every number,<br />a woman. A family.<br /><em
+                >A future.</em
+              >
+            </h2>
+            <p>
+              Safer pregnancies, skilled care and timely support can change the
+              course of a life. In Zambia, strengthening the people who deliver
+              that care is central to the change we want to see.
+            </p>
+            <div class="purpose-evidence">
+              <strong
+                >252
+                <span>maternal deaths per 100,000 live births</span></strong
+              >
+              <p>
+                Estimated for the seven years preceding the 2018 Zambia
+                Demographic and Health Survey.
+              </p>
+              <a
+                href="https://dhsprogram.com/pubs/pdf/FR361/FR361.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source: Zambia DHS 2018, Table 15.4 &nearr;</a
+              >
             </div>
+            <h3>From conversation to capacity.</h3>
+            <p>
+              The vision is to develop a
+              <strong
+                >Teach the Teacher curriculum at Cavendish University
+                Zambia</strong
+              >—helping educators strengthen the skills and confidence of those
+              who will care for women.
+            </p>
+            <p>
+              A needs assessment among medical and midwifery students and
+              faculty provides a starting point. Bringing practising health
+              professionals and community voices into the conversation is the
+              next vital step.
+            </p>
+            <a class="arrow-link" href="agenda.html"
+              >See how the programme brings this to life <span>&rarr;</span></a
+            >
           </div>
         </div>
       </section>
@@ -165,18 +376,18 @@
               <span class="section-tag">At a glance</span>
               <h2 class="section-title">Three days. One bold conversation.</h2>
               <p class="section-lead">
-                A high-level view of the conference journey. Visit the agenda
+                A high-level view of the conference journey. Visit the programme
                 page for sessions, times and programme details.
               </p>
             </div>
             <a class="arrow-link" href="agenda.html"
-              >View full agenda <span>&rarr;</span></a
+              >View full programme <span>&rarr;</span></a
             >
           </div>
           <div class="day-grid">
             <article class="day-card day-card-featured">
               <span class="day-number">01</span
-              ><span class="day-date">Wednesday &bull; 27 January</span>
+              ><span class="day-date">Monday &bull; 18 January</span>
               <h3>Health Equity</h3>
               <p>
                 Opening plenary, maternal health, access to care and the
@@ -186,8 +397,8 @@
             </article>
             <article class="day-card">
               <span class="day-number">02</span
-              ><span class="day-date">Thursday &bull; 28 January</span>
-              <h3>Leadership and Growth in Women's Health</h3>
+              ><span class="day-date">Tuesday &bull; 19 January</span>
+              <h3>Leadership &amp; Growth</h3>
               <p>
                 Workforce pathways, mentorship, policy leadership and practical
                 workshops for change-makers.
@@ -196,7 +407,7 @@
             </article>
             <article class="day-card">
               <span class="day-number">03</span
-              ><span class="day-date">Friday &bull; 29 January</span>
+              ><span class="day-date">Wednesday &bull; 20 January</span>
               <h3>Innovation &amp; Gala</h3>
               <p>
                 Digital health, clinical innovation, poster highlights and an
@@ -212,7 +423,10 @@
         <div class="editorial-image">
           <img
             src="images/research-dialogue.jpeg"
-            srcset="images/research-dialogue-640.jpeg 640w, images/research-dialogue.jpeg 1284w"
+            srcset="
+              images/research-dialogue-640.jpeg  640w,
+              images/research-dialogue.jpeg     1284w
+            "
             sizes="(max-width: 900px) 100vw, 55vw"
             width="1284"
             height="962"
@@ -305,7 +519,7 @@
               </div>
               <div class="speaker-info">
                 <span>Innovation</span>
-                <h3>Dr. Gloria Hutchinson-Colas</h3>
+                <h3>Prof. Juana Hutchinson-Colas</h3>
                 <p>Equity, menopause &amp; AI innovation</p>
               </div>
             </article>
@@ -364,7 +578,10 @@
           <figure class="gallery-item gallery-item-tall" data-reveal="left">
             <img
               src="images/women-health-keynote.jpeg"
-              srcset="images/women-health-keynote-640.jpeg 640w, images/women-health-keynote.jpeg 1284w"
+              srcset="
+                images/women-health-keynote-640.jpeg  640w,
+                images/women-health-keynote.jpeg     1284w
+              "
               sizes="(max-width: 900px) 100vw, 36vw"
               width="1284"
               height="1702"
@@ -377,7 +594,10 @@
           <figure class="gallery-item" data-reveal="up">
             <img
               src="images/conference-session.jpeg"
-              srcset="images/conference-session-640.jpeg 640w, images/conference-session.jpeg 1284w"
+              srcset="
+                images/conference-session-640.jpeg  640w,
+                images/conference-session.jpeg     1284w
+              "
               sizes="(max-width: 640px) 100vw, 32vw"
               width="1284"
               height="951"
@@ -390,7 +610,10 @@
           <figure class="gallery-item" data-reveal="up">
             <img
               src="images/women-leaders.jpeg"
-              srcset="images/women-leaders-640.jpeg 640w, images/women-leaders.jpeg 1284w"
+              srcset="
+                images/women-leaders-640.jpeg  640w,
+                images/women-leaders.jpeg     1284w
+              "
               sizes="(max-width: 640px) 100vw, 32vw"
               width="1284"
               height="846"
@@ -403,7 +626,10 @@
           <figure class="gallery-item gallery-item-wide" data-reveal="right">
             <img
               src="images/conference-networking.jpeg"
-              srcset="images/conference-networking-640.jpeg 640w, images/conference-networking.jpeg 1284w"
+              srcset="
+                images/conference-networking-640.jpeg  640w,
+                images/conference-networking.jpeg     1284w
+              "
               sizes="(max-width: 900px) 100vw, 64vw"
               width="1284"
               height="957"
@@ -597,13 +823,13 @@
         <div class="footer-brand">
           <span class="brand-mark">WHC</span>
           <p>
-            <strong>Women's Health Conference 2027</strong><br />27–29 January
+            <strong>Women's Health Conference 2027</strong><br />18–20 January
             &bull; Lusaka, Zambia
           </p>
         </div>
         <div class="footer-col">
           <h4>Explore</h4>
-          <a href="#about">About</a><a href="agenda.html">Agenda</a
+          <a href="#about">About</a><a href="agenda.html">Programme</a
           ><a href="#speakers">Speakers</a>
         </div>
         <div class="footer-col">
@@ -622,6 +848,55 @@
         ><span>Women's health. Shared purpose. Lasting change.</span>
       </div>
     </footer>
+    <dialog
+      class="calendar-dialog"
+      id="calendar-picker"
+      aria-labelledby="calendar-picker-title"
+      aria-describedby="calendar-picker-help"
+    >
+      <form method="dialog">
+        <button class="calendar-close" aria-label="Close calendar options">
+          &times;
+        </button>
+      </form>
+      <h2 id="calendar-picker-title">Save your conference dates</h2>
+      <p>18–20 January 2027 &bull; Lusaka, Zambia</p>
+      <p id="calendar-picker-help">
+        Choose your calendar, review the event and select Save.
+      </p>
+      <div class="calendar-options">
+        <a
+          href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Women%27s%20Health%20Conference%20%28WHC%29%202027&amp;dates=20270118%2F20270121&amp;ctz=Africa%2FLusaka&amp;location=Lusaka%2C%20Zambia&amp;details=Main%20conference%3A%20January%2018-20%2C%202027.%0APre-conference%3A%20January%2017."
+          target="_blank"
+          rel="noopener noreferrer"
+          >Google Calendar <span aria-hidden="true">&nearr;</span></a
+        >
+        <a
+          href="https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Women%27s%20Health%20Conference%20%28WHC%29%202027&amp;startdt=2027-01-18&amp;enddt=2027-01-21&amp;allday=true&amp;location=Lusaka%2C%20Zambia&amp;body=Main%20conference%3A%20January%2018-20%2C%202027.%20Pre-conference%3A%20January%2017."
+          target="_blank"
+          rel="noopener noreferrer"
+          >Outlook.com <span aria-hidden="true">&nearr;</span></a
+        >
+        <a
+          href="https://outlook.office.com/calendar/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&amp;rru=addevent&amp;subject=Women%27s%20Health%20Conference%20%28WHC%29%202027&amp;startdt=2027-01-18&amp;enddt=2027-01-21&amp;allday=true&amp;location=Lusaka%2C%20Zambia&amp;body=Main%20conference%3A%20January%2018-20%2C%202027.%20Pre-conference%3A%20January%2017."
+          target="_blank"
+          rel="noopener noreferrer"
+          >Outlook / Microsoft 365 <span aria-hidden="true">&nearr;</span></a
+        >
+        <a href="calendar/whc-2027.ics"
+          >Apple Calendar / Other <span aria-hidden="true">&darr;</span
+          ><small>Open the calendar file, then choose Add.</small></a
+        >
+      </div>
+    </dialog>
+    <noscript
+      ><p class="calendar-noscript">
+        Save the dates:
+        <a href="calendar/whc-2027.ics"
+          >Download the conference calendar event</a
+        >.
+      </p></noscript
+    >
     <script src="js/script.js"></script>
   </body>
 </html>
