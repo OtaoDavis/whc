@@ -221,9 +221,9 @@ body { overflow-x: hidden; }
 .speaker-photo { height: 330px; display: grid; place-items: center; background-color: #d8cedd; background-image: linear-gradient(145deg,#ece4ed,#b9a9c4); background-size: cover; background-position: center top; }
 .speaker-photo span { display: grid; place-items: center; width: 78px; height: 78px; border-radius: 50%; background: rgba(53,34,87,.88); border: 1px solid rgba(255,255,255,.45); color: #fff; font-family: var(--font-display); font-size: 1.45rem; }
 .speaker-photo.has-portrait span { opacity: 0; }
-.speaker-info { display: grid; grid-template-rows: auto auto 1fr; align-content: start; padding: 1.3rem; }
+.speaker-info { display: grid; grid-template-rows: auto auto 1fr; align-content: start; min-width: 0; padding: 1.3rem; }
 .speaker-info > span { color: var(--color-accent-dark); text-transform: uppercase; font-weight: 700; font-size: .67rem; letter-spacing: .1em; }
-.speaker-info h3 { font-family: var(--font-display); font-size: 1.3rem; margin: .35rem 0 .25rem; line-height: 1.25; min-height: 2.5em; }
+.speaker-info h3 { font-family: var(--font-display); font-size: var(--speaker-name-size, 1.1rem); margin: .35rem 0 .25rem; line-height: 1.25; min-width: 0; white-space: nowrap; }
 .speaker-info p { font-size: .82rem; color: var(--color-text-muted); }
 @supports (grid-template-rows: subgrid) {
   .speaker-track { grid-template-rows: 330px auto auto 1fr; row-gap: 0; }

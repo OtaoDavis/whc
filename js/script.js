@@ -146,6 +146,28 @@ document.addEventListener('DOMContentLoaded', () => {
     speakerNext.addEventListener('click', () => moveSpeakers(1));
   }
 
+  if (speakerTrack) {
+    const speakerNames = [...speakerTrack.querySelectorAll('.speaker-info h3')];
+    let nameFitFrame;
+    const fitSpeakerNames = () => {
+      cancelAnimationFrame(nameFitFrame);
+      nameFitFrame = requestAnimationFrame(() => {
+        const baseSize = parseFloat(getComputedStyle(document.documentElement).fontSize) * 1.3;
+        speakerTrack.style.setProperty('--speaker-name-size', `${baseSize}px`);
+        const scale = speakerNames.reduce((smallest, heading) => {
+          if (!heading.clientWidth) return smallest;
+          return Math.min(smallest, (heading.clientWidth - 2) / heading.scrollWidth);
+        }, 1);
+        // Keep all names the same size, fitting the longest without truncation.
+        speakerTrack.style.setProperty('--speaker-name-size', `${baseSize * scale}px`);
+      });
+    };
+    fitSpeakerNames();
+    if (document.fonts) document.fonts.ready.then(fitSpeakerNames);
+    if ('ResizeObserver' in window) new ResizeObserver(fitSpeakerNames).observe(speakerTrack);
+    else window.addEventListener('resize', fitSpeakerNames, { passive: true });
+  }
+
   document.querySelectorAll('.speaker-photo[data-portrait]').forEach((photo) => {
     const image = new Image();
     image.addEventListener('load', () => {
