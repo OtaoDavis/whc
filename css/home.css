@@ -130,6 +130,9 @@ body { overflow-x: hidden; }
 .partner-logo { display: flex; align-items: center; justify-content: center; min-height: 125px; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: 12px; background: #fff; transition: border-color .2s, box-shadow .2s; }
 .partner-logo img { display: block; width: 100%; max-width: 240px; height: 76px; object-fit: contain; }
 .partner-logo-cavendish img { max-width: 200px; }
+.partner-logo-rutgers { flex-direction: column; gap: .45rem; }
+.partner-logo-rutgers img { max-width: 180px; height: 48px; }
+.partner-institute-name { color: #333; text-align: center; font: 500 clamp(.7rem,1.1vw,.88rem)/1.25 var(--font-sans); }
 .partner-logo:hover { border-color: var(--color-accent); box-shadow: var(--shadow-sm); }
 .partner-logo:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 4px; }
 .purpose-impact { padding: 6rem 0; background: #eee8ee; }
@@ -171,6 +174,7 @@ body { overflow-x: hidden; }
   .purpose-partners ul { gap: 1.5rem 1rem; }
   .partner-logo { padding: .85rem; min-height: 108px; }
   .partner-logo img { height: 65px; }
+  .partner-logo-rutgers img { height: 38px; }
   .purpose-impact { padding: 4rem 0; }
   .purpose-impact-photo img { border-top-left-radius: 100px; }
   .purpose-evidence strong span { display: block; margin: .65rem 0 0; max-width: none; }
